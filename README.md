@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @AmirchikSamnarqand
+- 👋 Hi, I’m @amir
 - 👀 I’m interested in coding,future and robotics
 - 🌱 I’m currently learning python 
 - 💞️ I’m looking to collaborate on ...
